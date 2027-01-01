@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="Shift_JIS"?>
+<ModuleData Name="X21mus OPM1+SSG" FileCreator="X21mus" FileVersion="2026/12/28">
+
+	<InstrumentList>
+
+		<Map Name="Program Number">
+			<PC Name="Program 001" PC="1">
+				<Bank Name="Program 001" />
+			</PC>
+			<PC Name="Program 002" PC="2">
+				<Bank Name="Program 002" />
+			</PC>
+			<PC Name="Program 003" PC="3">
+				<Bank Name="Program 003" />
+			</PC>
+			<PC Name="Program 004" PC="4">
+				<Bank Name="Program 004" />
+			</PC>
+			<PC Name="Program 005" PC="5">
+				<Bank Name="Program 005" />
+			</PC>
+			<PC Name="Program 006" PC="6">
+				<Bank Name="Program 006" />
+			</PC>
+			<PC Name="Program 007" PC="7">
+				<Bank Name="Program 007" />
+			</PC>
+			<PC Name="Program 008" PC="8">
+				<Bank Name="Program 008" />
+			</PC>
+			<PC Name="Program 009" PC="9">
+				<Bank Name="Program 009" />
+			</PC>
+			<PC Name="Program 010" PC="10">
+				<Bank Name="Program 010" />
+			</PC>
+			<PC Name="Program 011" PC="11">
+				<Bank Name="Program 011" />
+			</PC>
+			<PC Name="Program 012" PC="12">
+				<Bank Name="Program 012" />
+			</PC>
+			<PC Name="Program 013" PC="13">
+				<Bank Name="Program 013" />
+			</PC>
+			<PC Name="Program 014" PC="14">
+				<Bank Name="Program 014" />
+			</PC>
+			<PC Name="Program 015" PC="15">
+				<Bank Name="Program 015" />
+			</PC>
+			<PC Name="Program 016" PC="16">
+				<Bank Name="Program 016" />
+			</PC>
+			<PC Name="Program 017" PC="17">
+				<Bank Name="Program 017" />
+			</PC>
+			<PC Name="Program 018" PC="18">
+				<Bank Name="Program 018" />
+			</PC>
+			<PC Name="Program 019" PC="19">
+				<Bank Name="Program 019" />
+			</PC>
+			<PC Name="Program 020" PC="20">
+				<Bank Name="Program 020" />
+			</PC>
+			<PC Name="Program 021" PC="21">
+				<Bank Name="Program 021" />
+			</PC>
+			<PC Name="Program 022" PC="22">
+				<Bank Name="Program 022" />
+			</PC>
+			<PC Name="Program 023" PC="23">
+				<Bank Name="Program 023" />
+			</PC>
+			<PC Name="Program 024" PC="24">
+				<Bank Name="Program 024" />
+			</PC>
+			<PC Name="Program 025" PC="25">
+				<Bank Name="Program 025" />
+			</PC>
+			<PC Name="Program 026" PC="26">
+				<Bank Name="Program 026" />
+			</PC>
+			<PC Name="Program 027" PC="27">
+				<Bank Name="Program 027" />
+			</PC>
+			<PC Name="Program 028" PC="28">
+				<Bank Name="Program 028" />
+			</PC>
+			<PC Name="Program 029" PC="29">
+				<Bank Name="Program 029" />
+			</PC>
+			<PC Name="Program 030" PC="30">
+				<Bank Name="Program 030" />
+			</PC>
+			<PC Name="Program 031" PC="31">
+				<Bank Name="Program 031" />
+			</PC>
+			<PC Name="Program 032" PC="32">
+				<Bank Name="Program 032" />
+			</PC>
+			<PC Name="Program 033" PC="33">
+				<Bank Name="Program 033" />
+			</PC>
+			<PC Name="Program 034" PC="34">
+				<Bank Name="Program 034" />
+			</PC>
+			<PC Name="Program 035" PC="35">
+				<Bank Name="Program 035" />
+			</PC>
+			<PC Name="Program 036" PC="36">
+				<Bank Name="Program 036" />
+			</PC>
+			<PC Name="Program 037" PC="37">
+				<Bank Name="Program 037" />
+			</PC>
+			<PC Name="Program 038" PC="38">
+				<Bank Name="Program 038" />
+			</PC>
+			<PC Name="Program 039" PC="39">
+				<Bank Name="Program 039" />
+			</PC>
+			<PC Name="Program 040" PC="40">
+				<Bank Name="Program 040" />
+			</PC>
+			<PC Name="Program 041" PC="41">
+				<Bank Name="Program 041" />
+			</PC>
+			<PC Name="Program 042" PC="42">
+				<Bank Name="Program 042" />
+			</PC>
+			<PC Name="Program 043" PC="43">
+				<Bank Name="Program 043" />
+			</PC>
+			<PC Name="Program 044" PC="44">
+				<Bank Name="Program 044" />
+			</PC>
+			<PC Name="Program 045" PC="45">
+				<Bank Name="Program 045" />
+			</PC>
+			<PC Name="Program 046" PC="46">
+				<Bank Name="Program 046" />
+			</PC>
+			<PC Name="Program 047" PC="47">
+				<Bank Name="Program 047" />
+			</PC>
+			<PC Name="Program 048" PC="48">
+				<Bank Name="Program 048" />
+			</PC>
+			<PC Name="Program 049" PC="49">
+				<Bank Name="Program 049" />
+			</PC>
+			<PC Name="Program 050" PC="50">
+				<Bank Name="Program 050" />
+			</PC>
+			<PC Name="Program 051" PC="51">
+				<Bank Name="Program 051" />
+			</PC>
+			<PC Name="Program 052" PC="52">
+				<Bank Name="Program 052" />
+			</PC>
+			<PC Name="Program 053" PC="53">
+				<Bank Name="Program 053" />
+			</PC>
+			<PC Name="Program 054" PC="54">
+				<Bank Name="Program 054" />
+			</PC>
+			<PC Name="Program 055" PC="55">
+				<Bank Name="Program 055" />
+			</PC>
+			<PC Name="Program 056" PC="56">
+				<Bank Name="Program 056" />
+			</PC>
+			<PC Name="Program 057" PC="57">
+				<Bank Name="Program 057" />
+			</PC>
+			<PC Name="Program 058" PC="58">
+				<Bank Name="Program 058" />
+			</PC>
+			<PC Name="Program 059" PC="59">
+				<Bank Name="Program 059" />
+			</PC>
+			<PC Name="Program 060" PC="60">
+				<Bank Name="Program 060" />
+			</PC>
+			<PC Name="Program 061" PC="61">
+				<Bank Name="Program 061" />
+			</PC>
+			<PC Name="Program 062" PC="62">
+				<Bank Name="Program 062" />
+			</PC>
+			<PC Name="Program 063" PC="63">
+				<Bank Name="Program 063" />
+			</PC>
+			<PC Name="Program 064" PC="64">
+				<Bank Name="Program 064" />
+			</PC>
+			<PC Name="Program 065" PC="65">
+				<Bank Name="Program 065" />
+			</PC>
+			<PC Name="Program 066" PC="66">
+				<Bank Name="Program 066" />
+			</PC>
+			<PC Name="Program 067" PC="67">
+				<Bank Name="Program 067" />
+			</PC>
+			<PC Name="Program 068" PC="68">
+				<Bank Name="Program 068" />
+			</PC>
+			<PC Name="Program 069" PC="69">
+				<Bank Name="Program 069" />
+			</PC>
+			<PC Name="Program 070" PC="70">
+				<Bank Name="Program 070" />
+			</PC>
+			<PC Name="Program 071" PC="71">
+				<Bank Name="Program 071" />
+			</PC>
+			<PC Name="Program 072" PC="72">
+				<Bank Name="Program 072" />
+			</PC>
+			<PC Name="Program 073" PC="73">
+				<Bank Name="Program 073" />
+			</PC>
+			<PC Name="Program 074" PC="74">
+				<Bank Name="Program 074" />
+			</PC>
+			<PC Name="Program 075" PC="75">
+				<Bank Name="Program 075" />
+			</PC>
+			<PC Name="Program 076" PC="76">
+				<Bank Name="Program 076" />
+			</PC>
+			<PC Name="Program 077" PC="77">
+				<Bank Name="Program 077" />
+			</PC>
+			<PC Name="Program 078" PC="78">
+				<Bank Name="Program 078" />
+			</PC>
+			<PC Name="Program 079" PC="79">
+				<Bank Name="Program 079" />
+			</PC>
+			<PC Name="Program 080" PC="80">
+				<Bank Name="Program 080" />
+			</PC>
+			<PC Name="Program 081" PC="81">
+				<Bank Name="Program 081" />
+			</PC>
+			<PC Name="Program 082" PC="82">
+				<Bank Name="Program 082" />
+			</PC>
+			<PC Name="Program 083" PC="83">
+				<Bank Name="Program 083" />
+			</PC>
+			<PC Name="Program 084" PC="84">
+				<Bank Name="Program 084" />
+			</PC>
+			<PC Name="Program 085" PC="85">
+				<Bank Name="Program 085" />
+			</PC>
+			<PC Name="Program 086" PC="86">
+				<Bank Name="Program 086" />
+			</PC>
+			<PC Name="Program 087" PC="87">
+				<Bank Name="Program 087" />
+			</PC>
+			<PC Name="Program 088" PC="88">
+				<Bank Name="Program 088" />
+			</PC>
+			<PC Name="Program 089" PC="89">
+				<Bank Name="Program 089" />
+			</PC>
+			<PC Name="Program 090" PC="90">
+				<Bank Name="Program 090" />
+			</PC>
+			<PC Name="Program 091" PC="91">
+				<Bank Name="Program 091" />
+			</PC>
+			<PC Name="Program 092" PC="92">
+				<Bank Name="Program 092" />
+			</PC>
+			<PC Name="Program 093" PC="93">
+				<Bank Name="Program 093" />
+			</PC>
+			<PC Name="Program 094" PC="94">
+				<Bank Name="Program 094" />
+			</PC>
+			<PC Name="Program 095" PC="95">
+				<Bank Name="Program 095" />
+			</PC>
+			<PC Name="Program 096" PC="96">
+				<Bank Name="Program 096" />
+			</PC>
+			<PC Name="Program 097" PC="97">
+				<Bank Name="Program 097" />
+			</PC>
+			<PC Name="Program 098" PC="98">
+				<Bank Name="Program 098" />
+			</PC>
+			<PC Name="Program 099" PC="99">
+				<Bank Name="Program 099" />
+			</PC>
+			<PC Name="Program 100" PC="100">
+				<Bank Name="Program 100" />
+			</PC>
+			<PC Name="Program 101" PC="101">
+				<Bank Name="Program 101" />
+			</PC>
+			<PC Name="Program 102" PC="102">
+				<Bank Name="Program 102" />
+			</PC>
+			<PC Name="Program 103" PC="103">
+				<Bank Name="Program 103" />
+			</PC>
+			<PC Name="Program 104" PC="104">
+				<Bank Name="Program 104" />
+			</PC>
+			<PC Name="Program 105" PC="105">
+				<Bank Name="Program 105" />
+			</PC>
+			<PC Name="Program 106" PC="106">
+				<Bank Name="Program 106" />
+			</PC>
+			<PC Name="Program 107" PC="107">
+				<Bank Name="Program 107" />
+			</PC>
+			<PC Name="Program 108" PC="108">
+				<Bank Name="Program 108" />
+			</PC>
+			<PC Name="Program 109" PC="109">
+				<Bank Name="Program 109" />
+			</PC>
+			<PC Name="Program 110" PC="110">
+				<Bank Name="Program 110" />
+			</PC>
+			<PC Name="Program 111" PC="111">
+				<Bank Name="Program 111" />
+			</PC>
+			<PC Name="Program 112" PC="112">
+				<Bank Name="Program 112" />
+			</PC>
+			<PC Name="Program 113" PC="113">
+				<Bank Name="Program 113" />
+			</PC>
+			<PC Name="Program 114" PC="114">
+				<Bank Name="Program 114" />
+			</PC>
+			<PC Name="Program 115" PC="115">
+				<Bank Name="Program 115" />
+			</PC>
+			<PC Name="Program 116" PC="116">
+				<Bank Name="Program 116" />
+			</PC>
+			<PC Name="Program 117" PC="117">
+				<Bank Name="Program 117" />
+			</PC>
+			<PC Name="Program 118" PC="118">
+				<Bank Name="Program 118" />
+			</PC>
+			<PC Name="Program 119" PC="119">
+				<Bank Name="Program 119" />
+			</PC>
+			<PC Name="Program 120" PC="120">
+				<Bank Name="Program 120" />
+			</PC>
+			<PC Name="Program 121" PC="121">
+				<Bank Name="Program 121" />
+			</PC>
+			<PC Name="Program 122" PC="122">
+				<Bank Name="Program 122" />
+			</PC>
+			<PC Name="Program 123" PC="123">
+				<Bank Name="Program 123" />
+			</PC>
+			<PC Name="Program 124" PC="124">
+				<Bank Name="Program 124" />
+			</PC>
+			<PC Name="Program 125" PC="125">
+				<Bank Name="Program 125" />
+			</PC>
+			<PC Name="Program 126" PC="126">
+				<Bank Name="Program 126" />
+			</PC>
+			<PC Name="Program 127" PC="127">
+				<Bank Name="Program 127" />
+			</PC>
+			<PC Name="Program 128" PC="128">
+				<Bank Name="Program 128" />
+			</PC>
+		</Map>
+
+	</InstrumentList>
+
+	<ControlChangeMacroList>
+
+		<Folder Name="X21mus">
+    <CCM ID="1" Name="Vibrato Depth (CC1)" Color="#339933">
+      <Value Default="0" Min="0" Max="127" />
+      <Memo>FM・SSG。キーオンからすぐにかかるビブラート。深さ＝値÷127 × 揺れ幅（RPN「ビブラートの揺れ幅」。初期値は ±0.5 半音）。\n遅れてかけたいときは CC77・CC78 を使い、CC1 は 0 のままにする</Memo>
+      <Data>@CC 1 #VL</Data>
+    </CCM>
+    <CCM ID="6" Name="Data Entry MSB (CC6)" Color="#008080">
+      <Value Default="0" Min="0" Max="127" />
+      <Memo>CC101・CC100 で選んだ RPN の値（上位）。RPN 0,0：ピッチベンドの幅（半音。24 を越えてもそのまま使う）。\nRPN 0,5：ビブラートの揺れ幅（半音）。ほかの RPN では何もしない</Memo>
+      <Data>@CC 6 #VL</Data>
+    </CCM>
+    <CCM ID="7" Name="Volume (CC7)" Color="#FF0000">
+      <Value Default="127" Min="0" Max="127" />
+      <Memo>FM：127 がそのまま（40×log10(値÷127) dB）。0 は音を出さない。\nSSG：0～15 が音量の段（16 以上は 15）。来ていなければ 15</Memo>
+      <Data>@CC 7 #VL</Data>
+    </CCM>
+    <CCM ID="10" Name="Pan (CC10)" Color="#FF8000">
+      <Value Default="64" Min="0" Max="127">
+        <Entry Label="Left" Value="0" />
+        <Entry Label="Center" Value="64" />
+        <Entry Label="Right" Value="127" />
+      </Value>
+      <Memo>FM だけ。0～42＝左、43～84＝中央、85～127＝右。\n来るまでは音色ファイルの PAN</Memo>
+      <Data>@CC 10 #VL</Data>
+    </CCM>
+    <CCM ID="11" Name="Expression (CC11)" Color="#BB9900">
+      <Value Default="127" Min="0" Max="127" />
+      <Memo>FM だけ。127 がそのまま（40×log10(値÷127) dB）。0 は音を出さない</Memo>
+      <Data>@CC 11 #VL</Data>
+    </CCM>
+    <CCM ID="20" Name="SSG Tone/Noise (CC20)">
+      <Value Default="0" Min="0" Max="127">
+        <Entry Label="Tone" Value="0" />
+        <Entry Label="Noise" Value="64" />
+        <Entry Label="Both" Value="127" />
+      </Value>
+      <Memo>SSG だけ。0～42＝トーン、43～84＝ノイズ、85～127＝両方。来ていなければトーン</Memo>
+      <Data>@CC 20 #VL</Data>
+    </CCM>
+    <CCM ID="21" Name="SSG Noise Pitch (CC21)">
+      <Value Default="0" Min="0" Max="127" />
+      <Memo>SSG だけ。値を 4 で割って 0～31 にする。\nノイズの高さは SSG の3ch で1つ（あとから書いたほう）</Memo>
+      <Data>@CC 21 #VL</Data>
+    </CCM>
+    <CCM ID="38" Name="Data Entry LSB (CC38)" Color="#008080">
+      <Value Default="0" Min="0" Max="127" />
+      <Memo>CC101・CC100 で選んだ RPN の値（下位）。RPN 0,0：ピッチベンドの幅のセント（÷100 を半音に足す）。\nRPN 0,5：ビブラートの揺れ幅の半音の 1/128</Memo>
+      <Data>@CC 38 #VL</Data>
+    </CCM>
+    <CCM ID="76" Name="Vibrato Rate (CC76)" Color="#339933">
+      <Value Default="64" Min="0" Max="127" />
+      <Memo>FM・SSG。速さ(Hz) ＝ 値 × 6÷64。32 で 3Hz、64 で 6Hz、96 で 9Hz、127 で約11.9Hz。0 で揺れない。来ていなければ 64</Memo>
+      <Data>@CC 76 #VL</Data>
+    </CCM>
+    <CCM ID="77" Name="Delayed Vibrato Depth (CC77)" Color="#339933">
+      <Value Default="64" Min="0" Max="127" />
+      <Memo>FM・SSG。0～64 ではかからない。65～127 で、CC78 の遅れのあとに、深さ (値－64)÷63 を CC1 の深さに足す。\n96 で揺れ幅の約半分、127 で揺れ幅いっぱい。来ていなければ 64</Memo>
+      <Data>@CC 77 #VL</Data>
+    </CCM>
+    <CCM ID="78" Name="Vibrato Delay (CC78)" Color="#339933">
+      <Value Default="64" Min="0" Max="127" />
+      <Memo>FM・SSG。キーオンから CC77 のビブラートがかかり始めるまでの時間。時間(秒) ＝ (値－64) × 0.05。\n64 以下で 0秒、70 で 0.3秒、80 で 0.8秒、96 で 1.6秒、127 で 3.15秒。CC1 には効かない。音が鳴るたびに 0 から数え直す。来ていなければ 64</Memo>
+      <Data>@CC 78 #VL</Data>
+    </CCM>
+    <CCM ID="94" Name="Detune (CC94)" Color="#0000FF">
+      <Value Default="64" Min="0" Max="127" />
+      <Memo>FM・SSG。64 でずらさない。1 につき半音の 1/64（約1.6セント）ずつずらす。来ていなければ 64</Memo>
+      <Data>@CC 94 #VL</Data>
+    </CCM>
+    <CCM ID="100" Name="RPN LSB (CC100)" Color="#008080">
+      <Value Default="0" Min="0" Max="127" />
+      <Memo>RPN の番号の下位。CC101 と合わせて、CC6・CC38 で値を入れる RPN を選ぶ。\nX21mus で効くのは 0,0（ピッチベンドの幅）と 0,5（ビブラートの揺れ幅）。127,127 で選ぶのをやめる</Memo>
+      <Data>@CC 100 #VL</Data>
+    </CCM>
+    <CCM ID="101" Name="RPN MSB (CC101)" Color="#008080">
+      <Value Default="0" Min="0" Max="127" />
+      <Memo>RPN の番号の上位（ふつうは 0）。CC100 と合わせて、CC6・CC38 で値を入れる RPN を選ぶ。\n127,127 で選ぶのをやめる</Memo>
+      <Data>@CC 101 #VL</Data>
+    </CCM>
+    <CCM ID="110" Name="Start Position (CC110)">
+      <Memo>曲を鳴らし始める位置。X1 に送ったあとは、ここで待つ。HDD から読んだあとは、ここから自動で鳴る。\nどのトラックに置いてもよい。2つ以上あれば、いちばん前のもの</Memo>
+      <Data>@CC 110 0</Data>
+    </CCM>
+    <CCM ID="111" Name="Loop Position (CC111)">
+      <Memo>曲の終わりのあと、この位置に戻る。どのトラックに置いてもよい。2つ以上あれば、いちばん前のもの</Memo>
+      <Data>@CC 111 0</Data>
+    </CCM>
+    <CCM ID="112" Name="Port Assign (CC112)">
+      <Value Default="1" Min="1" Max="2">
+        <Entry Label="OPM1+SSG" Value="1" />
+        <Entry Label="OPM2+PCM" Value="2" />
+      </Value>
+      <Memo>このトラックのポートが、OPM1 側（1。FM01～08・SSG1～3）か OPM2 側（2。FM09～16・PCM1・PCM2）かを決める印。\nポートごとに、ch1 のトラックに1つ入れる。ポート番号のない MIDI では、全部のトラックに入れる</Memo>
+      <Data>@CC 112 #VL</Data>
+    </CCM>
+    <CCM ID="113" Name="PCM Master Volume (CC113)">
+      <Value Default="32" Min="0" Max="127" />
+      <Memo>PCM1・PCM2 をまとめた音量。値÷64 倍（32 で 1/2 倍、64 で 1 倍、127 で約 2 倍）。0 は音を出さない。来ていなければ 32。\n大きくすると、PCM の音が重なった所で割れやすくなる。どのトラックに置いてもよい。曲に1つで、2つ以上あれば、いちばん前のもの</Memo>
+      <Data>@CC 113 #VL</Data>
+    </CCM>
+    <CCM ID="114" Name="End Position (CC114)">
+      <Memo>曲の終わり。ここより後ろは使わない。置かなければ、いちばん後ろのイベントが終わり。どのトラックに置いてもよい。2つ以上あれば、いちばん前のもの</Memo>
+      <Data>@CC 114 0</Data>
+    </CCM>
+    <CCM ID="1001" Name="Pitch Bend" Color="#0000FF">
+      <Value Default="0" Min="-8192" Max="8191" Offset="8192" />
+      <Memo>FM・SSG。音の高さをずらす。0 でずらさない。幅は「Pitch Bend Range (RPN 0)」で決め、来ていなければ ±2半音。\nFM は KC・KF（半音の 1/64 まで）、SSG は音程の周期を変える</Memo>
+      <Data>@PB #VH #VL</Data>
+    </CCM>
+    <CCM ID="1000" Name="Pitch Bend Range (RPN 0)">
+      <Value Default="2" Min="0" Max="24" />
+      <Memo>ピッチベンドの幅（半音）。来ていなければ ±2半音</Memo>
+      <Data>@RPN 0 0 #VL 0</Data>
+    </CCM>
+    <CCM ID="1005" Name="Vibrato Depth Range (RPN 5)" Color="#339933">
+      <Value Default="0" Min="0" Max="24" />
+      <Gate Default="64" Min="0" Max="127" />
+      <Memo>CC1・CC77 の深さがいちばん大きいときの揺れ幅。Value が半音、Gate が半音の 1/128。\n来ていなければ Value 0・Gate 64（±0.5 半音）。±1 半音なら Value 1・Gate 0</Memo>
+      <Data>@RPN 0 5 #VL #GL</Data>
+    </CCM>
+		</Folder>
+
+	</ControlChangeMacroList>
+
+	<DefaultData>
+
+		<Track Ch="1" Name="FM01">
+			<Comment Tick="480" Text="--- Part Setup ---" />
+			<CC      Tick="480" ID="11" Value="127" />
+			<CC      Tick="485" ID="112" Value="1" />
+			<CC      Tick="490" ID="94" Value="64" />
+			<CC      Tick="495" ID="1001" Value="0" />
+			<CC      Tick="500" ID="1" Value="0" />
+			<CC      Tick="510" ID="76" Value="64" />
+			<CC      Tick="520" ID="77" Value="64" />
+			<CC      Tick="530" ID="78" Value="64" />
+			<PC      Tick="540" PC="1" />
+			<CC      Tick="550" ID="10" Value="64" />
+			<CC      Tick="560" ID="7" Value="127" />
+			<Comment Tick="3840" Text="--- Start ---" />
+			<CC      Tick="3840" ID="110" />
+			<EOT     Tick="5760" />
+		</Track>
+
+		<Track Ch="2" Name="FM02">
+			<Comment Tick="481" Text="--- Part Setup ---" />
+			<CC      Tick="481" ID="11" Value="127" />
+			<CC      Tick="491" ID="94" Value="64" />
+			<CC      Tick="496" ID="1001" Value="0" />
+			<CC      Tick="501" ID="1" Value="0" />
+			<CC      Tick="511" ID="76" Value="64" />
+			<CC      Tick="521" ID="77" Value="64" />
+			<CC      Tick="531" ID="78" Value="64" />
+			<PC      Tick="541" PC="1" />
+			<CC      Tick="551" ID="10" Value="64" />
+			<CC      Tick="561" ID="7" Value="127" />
+			<EOT     Tick="5760" />
+		</Track>
+
+		<Track Ch="3" Name="FM03">
+			<Comment Tick="482" Text="--- Part Setup ---" />
+			<CC      Tick="482" ID="11" Value="127" />
+			<CC      Tick="492" ID="94" Value="64" />
+			<CC      Tick="497" ID="1001" Value="0" />
+			<CC      Tick="502" ID="1" Value="0" />
+			<CC      Tick="512" ID="76" Value="64" />
+			<CC      Tick="522" ID="77" Value="64" />
+			<CC      Tick="532" ID="78" Value="64" />
+			<PC      Tick="542" PC="1" />
+			<CC      Tick="552" ID="10" Value="64" />
+			<CC      Tick="562" ID="7" Value="127" />
+			<EOT     Tick="5760" />
+		</Track>
+
+		<Track Ch="4" Name="FM04">
+			<Comment Tick="483" Text="--- Part Setup ---" />
+			<CC      Tick="483" ID="11" Value="127" />
+			<CC      Tick="493" ID="94" Value="64" />
+			<CC      Tick="498" ID="1001" Value="0" />
+			<CC      Tick="503" ID="1" Value="0" />
+			<CC      Tick="513" ID="76" Value="64" />
+			<CC      Tick="523" ID="77" Value="64" />
+			<CC      Tick="533" ID="78" Value="64" />
+			<PC      Tick="543" PC="1" />
+			<CC      Tick="553" ID="10" Value="64" />
+			<CC      Tick="563" ID="7" Value="127" />
+			<EOT     Tick="5760" />
+		</Track>
+
+		<Track Ch="5" Name="FM05">
+			<Comment Tick="484" Text="--- Part Setup ---" />
+			<CC      Tick="484" ID="11" Value="127" />
+			<CC      Tick="494" ID="94" Value="64" />
+			<CC      Tick="499" ID="1001" Value="0" />
+			<CC      Tick="504" ID="1" Value="0" />
+			<CC      Tick="514" ID="76" Value="64" />
+			<CC      Tick="524" ID="77" Value="64" />
+			<CC      Tick="534" ID="78" Value="64" />
+			<PC      Tick="544" PC="1" />
+			<CC      Tick="554" ID="10" Value="64" />
+			<CC      Tick="564" ID="7" Value="127" />
+			<EOT     Tick="5760" />
+		</Track>
+
+		<Track Ch="6" Name="FM06">
+			<Comment Tick="485" Text="--- Part Setup ---" />
+			<CC      Tick="485" ID="11" Value="127" />
+			<CC      Tick="495" ID="94" Value="64" />
+			<CC      Tick="500" ID="1001" Value="0" />
+			<CC      Tick="505" ID="1" Value="0" />
+			<CC      Tick="515" ID="76" Value="64" />
+			<CC      Tick="525" ID="77" Value="64" />
+			<CC      Tick="535" ID="78" Value="64" />
+			<PC      Tick="545" PC="1" />
+			<CC      Tick="555" ID="10" Value="64" />
+			<CC      Tick="565" ID="7" Value="127" />
+			<EOT     Tick="5760" />
+		</Track>
+
+		<Track Ch="7" Name="FM07">
+			<Comment Tick="486" Text="--- Part Setup ---" />
+			<CC      Tick="486" ID="11" Value="127" />
+			<CC      Tick="496" ID="94" Value="64" />
+			<CC      Tick="501" ID="1001" Value="0" />
+			<CC      Tick="506" ID="1" Value="0" />
+			<CC      Tick="516" ID="76" Value="64" />
+			<CC      Tick="526" ID="77" Value="64" />
+			<CC      Tick="536" ID="78" Value="64" />
+			<PC      Tick="546" PC="1" />
+			<CC      Tick="556" ID="10" Value="64" />
+			<CC      Tick="566" ID="7" Value="127" />
+			<EOT     Tick="5760" />
+		</Track>
+
+		<Track Ch="8" Name="FM08">
+			<Comment Tick="487" Text="--- Part Setup ---" />
+			<CC      Tick="487" ID="11" Value="127" />
+			<CC      Tick="497" ID="94" Value="64" />
+			<CC      Tick="502" ID="1001" Value="0" />
+			<CC      Tick="507" ID="1" Value="0" />
+			<CC      Tick="517" ID="76" Value="64" />
+			<CC      Tick="527" ID="77" Value="64" />
+			<CC      Tick="537" ID="78" Value="64" />
+			<PC      Tick="547" PC="1" />
+			<CC      Tick="557" ID="10" Value="64" />
+			<CC      Tick="567" ID="7" Value="127" />
+			<EOT     Tick="5760" />
+		</Track>
+
+		<Track Ch="9" Name="SSG1">
+			<Comment Tick="488" Text="--- Part Setup ---" />
+			<CC      Tick="488" ID="20" Value="0" />
+			<CC      Tick="498" ID="94" Value="64" />
+			<CC      Tick="503" ID="1001" Value="0" />
+			<CC      Tick="508" ID="1" Value="0" />
+			<CC      Tick="518" ID="76" Value="64" />
+			<CC      Tick="528" ID="77" Value="64" />
+			<CC      Tick="538" ID="78" Value="64" />
+			<PC      Tick="548" PC="1" />
+			<CC      Tick="558" ID="7" Value="15" />
+			<EOT     Tick="5760" />
+		</Track>
+
+		<Track Ch="10" Name="SSG2">
+			<Comment Tick="489" Text="--- Part Setup ---" />
+			<CC      Tick="489" ID="20" Value="0" />
+			<CC      Tick="499" ID="94" Value="64" />
+			<CC      Tick="504" ID="1001" Value="0" />
+			<CC      Tick="509" ID="1" Value="0" />
+			<CC      Tick="519" ID="76" Value="64" />
+			<CC      Tick="529" ID="77" Value="64" />
+			<CC      Tick="539" ID="78" Value="64" />
+			<PC      Tick="549" PC="1" />
+			<CC      Tick="559" ID="7" Value="15" />
+			<EOT     Tick="5760" />
+		</Track>
+
+		<Track Ch="11" Name="SSG3">
+			<Comment Tick="490" Text="--- Part Setup ---" />
+			<CC      Tick="490" ID="20" Value="0" />
+			<CC      Tick="500" ID="94" Value="64" />
+			<CC      Tick="505" ID="1001" Value="0" />
+			<CC      Tick="510" ID="1" Value="0" />
+			<CC      Tick="520" ID="76" Value="64" />
+			<CC      Tick="530" ID="77" Value="64" />
+			<CC      Tick="540" ID="78" Value="64" />
+			<PC      Tick="550" PC="1" />
+			<CC      Tick="560" ID="7" Value="15" />
+			<EOT     Tick="5760" />
+		</Track>
+
+	</DefaultData>
+
+</ModuleData>

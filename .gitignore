@@ -1,0 +1,10 @@
+# ソースから作るとできるもの
+bin/
+obj/
+.vs/
+*.user
+x1/*.COM
+x1/*.BIN
+x1/*.RAW
+x1/*.LST
+x1/VERSION.ASM

@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\X21mus.Core\X21mus.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- WPF では System.IO が自動では入らない（図形の Path と名前がぶつかるため）。図形の Path は使わないので入れる -->
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- 画面ごとの表示の拡大に正しく対応する（PerMonitorV2） -->
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+</Project>

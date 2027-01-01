@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\X21mus.Core\X21mus.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 音を出す（WASAPI）・MIDI を受ける。MIT ライセンス -->
+    <PackageReference Include="NAudio" Version="2.2.1" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <PlatformTarget>x64</PlatformTarget>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <YmfmDir>..\X21Synth.Ymfm\</YmfmDir>
+    <YmfmDll>$(YmfmDir)bin\X21SynthYmfm.dll</YmfmDll>
+  </PropertyGroup>
+
+  <!-- ymfm の DLL を作る（X21Synth.Ymfm\build.bat。ソースが変わったときだけ） -->
+  <Target Name="BuildYmfm" BeforeTargets="BeforeBuild"
+          Inputs="$(YmfmDir)X21SynthYmfm.cpp;$(YmfmDir)ymfm\ymfm_opm.cpp;$(YmfmDir)ymfm\ymfm_ssg.cpp;$(YmfmDir)ymfm\ymfm_fm.ipp;$(YmfmDir)ymfm\ymfm.h;$(YmfmDir)ymfm\ymfm_fm.h;$(YmfmDir)ymfm\ymfm_opm.h;$(YmfmDir)ymfm\ymfm_ssg.h"
+          Outputs="$(YmfmDll)">
+    <Exec Command="&quot;$(YmfmDir)build.bat&quot;" />
+  </Target>
+
+  <ItemGroup>
+    <None Include="$(YmfmDll)" Link="X21SynthYmfm.dll" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+    <None Include="$(YmfmDir)ymfm\LICENSE" Link="licenses\ymfm-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,11 @@
+[X21PCM]
+Version=1
+Rate=0
+X1Name=JINGLE
+MaxCount=8
+Combo=1
+
+[PCM1.Slot00]
+Wav=JG_DOON.WAV
+Name=DOON
+Normalize=0

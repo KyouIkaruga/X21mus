@@ -1,0 +1,35 @@
+X21mus が使わせてもらっているもの
+
+X21mus のプログラムと説明書は、MIT ライセンスです（Copyright (c) 2026 Kyou Ikaruga）。
+次のものは、それぞれのライセンスに従って使っています。
+
+
+■ ymfm
+    作者            Aaron Giles
+    公開している所  https://github.com/aaronsgiles/ymfm
+    使っている所    X21Synth.exe（FM と SSG の音）
+    ライセンス      BSD 3-Clause（ymfm-LICENSE.txt）
+
+■ ZX0
+    作者            Einar Saukas
+    公開している所  https://github.com/einar-saukas/ZX0
+    使っている所    X21MAKER.exe・X21Synth.exe の共通の部品と、X21PLAY.COM
+                    （曲のファイル .X21 の圧縮と展開）
+    ライセンス      BSD 3-Clause（ZX0-LICENSE.txt）
+
+■ NAudio 2.2.1
+    作者            Mark Heath
+    公開している所  https://github.com/naudio/NAudio
+    使っている所    X21Synth.exe（MIDI の入力と音の出力）
+    ライセンス      MIT（NAudio-LICENSE.txt）
+
+■ .NET 10
+    作者            .NET Foundation とほかの協力者、Microsoft
+    公開している所  https://github.com/dotnet
+    使っている所    X21MAKER.exe・X21Synth.exe を動かす土台
+                    （.NET を別に入れなくても動くように、exe の中に入っています）
+    ライセンス      MIT（dotnet-LICENSE.txt）
+                    .NET に入っている、ほかの人のもの（dotnet-THIRD-PARTY-NOTICES.txt）
+                    Microsoft の Windows 用の部品（dotnet-LIBRARY-LICENSE.txt）
+                    どの部品がどのライセンスかの一覧
+                    https://github.com/dotnet/core/blob/main/license-information-windows.md

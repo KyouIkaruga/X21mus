@@ -1,0 +1,9 @@
+# 改行と文字コードを変えず、そのまま扱う（Shift-JIS や CRLF のファイルがあるため）
+* -text
+*.pdf binary
+*.png binary
+
+# GitHub の、使っている言語の集計に入れないもの
+docs/** linguist-documentation
+licenses/** linguist-documentation
+pc/X21Synth.Ymfm/ymfm/** linguist-vendored

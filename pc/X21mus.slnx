@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="X21mus.Core/X21mus.Core.csproj" />
+  <Project Path="X21MAKER/X21MAKER.csproj" />
+  <Project Path="X21Synth/X21Synth.csproj" />
+</Solution>
